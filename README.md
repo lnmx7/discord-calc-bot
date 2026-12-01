@@ -5,6 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-calc-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/discord_calc_bot.zip)
 
 **Version:** 1.0.0  
+**Language:** JavaScript  
 `Discord` `Bot` `JavaScript` `Node.js` `discord.js` `Calculator` `Utility`
 
 ## 🚀 طريقة التشغيل
