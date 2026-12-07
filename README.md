@@ -2,7 +2,7 @@
 
 > Safe calculator with /calc supporting + - * / % ^ and parentheses, for example (2 + 3) * 4 ^ 2. It parses expressions itself without eval, and blocks division by zero and oversized exponents.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/discord-calc-bot) · [⬇️ Download / تحميل](https://ahmadds.qzz.io/files/discord_calc_bot.zip)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/discord-calc-bot) · [⬇️ Download / تحميل](https://lnmxapp.com/files/discord_calc_bot.zip)
 
 **Version:** 1.0.0  
 **Language:** JavaScript  
@@ -27,6 +27,6 @@
 بوت حاسبة آمن يحسب التعابير الرياضية بأمر /calc، ويدعم + - * / % ^ والأقواس، مثل (2 + 3) * 4 ^ 2. يحلل التعبير بنفسه بدون eval، ويمنع الأسس الكبيرة جداً والقسمة على صفر.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/discord-calc-bot/releases)
